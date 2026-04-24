@@ -1,0 +1,64 @@
+/* ─── Admin-specific overrides ────────────────────────────── */
+.admin-badge {
+  background: rgba(245, 158, 11, .15);
+  color: var(--accent);
+  border: 1px solid rgba(245, 158, 11, .3);
+  padding: .2rem .65rem;
+  border-radius: 999px;
+  font-size: .65rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.stat-card--admin::before {
+  background: var(--accent);
+}
+
+.stat-card--success::before {
+  background: var(--success);
+}
+
+.stat-card--info::before {
+  background: var(--info);
+}
+
+.stat-card--danger::before {
+  background: var(--danger);
+}
+
+.agent-status-active {
+  color: var(--success);
+}
+
+.agent-status-inactive {
+  color: var(--danger);
+}
+
+/* SMS preview box */
+.sms-preview {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: .85rem 1rem;
+  font-size: .8rem;
+  color: var(--text);
+  min-height: 80px;
+  white-space: pre-wrap;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.sms-preview em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+/* SMS Log table */
+.sms-log-sep {
+  background: var(--surface2);
+  color: var(--muted);
+  font-size: .65rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: .45rem;
+}

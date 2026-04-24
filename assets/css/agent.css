@@ -1,0 +1,46 @@
+/* ─── Agent-specific overrides ────────────────────────────── */
+.branch-banner {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--surface2) 100%);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.branch-banner__icon {
+  font-size: 1.75rem;
+}
+
+.branch-banner__city {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: .06em;
+  line-height: 1;
+}
+
+.branch-banner__label {
+  font-size: .7rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+/* Donut chart ring */
+.donut-ring {
+  transform: rotate(-90deg);
+}
+
+.donut-ring circle {
+  fill: none;
+  stroke-width: 14;
+}
+
+.donut-ring .track {
+  stroke: var(--surface2);
+}
